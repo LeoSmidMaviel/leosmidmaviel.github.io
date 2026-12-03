@@ -914,3 +914,50 @@ img {
         height: 550px;
     }
 }
+
+/* ================= PAGE PROJET ================= */
+
+.project-page {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.project-page h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    margin: 25px 0 10px;
+}
+
+.back-link {
+    margin-bottom: 10px;
+}
+
+.project-block {
+    margin-top: 35px;
+    padding: 25px;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.project-block h2 {
+    font-size: 21px;
+    color: var(--blue-light);
+    margin-bottom: 12px;
+}
+
+.project-block p,
+.project-block li {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.project-block ul {
+    padding-left: 22px;
+}
+
+.project-block img {
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
